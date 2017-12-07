@@ -1,5 +1,7 @@
 Trẻ em như búp trên cành, biết ăn biết ngủ biết học hành là ngoan. Quả đúng như vậy, đối với mỗi bé giấc ngủ là chìa khóa quan trọng cho sự phát triển toàn diện thể chất và trí não về sau này. Chính vì thế mà các bậc cha mẹ phải chăm chút chiếc giường ngay từ khi bé mới lọt lòng để bé ngoan ngoãn ngủ ngon mỗi ngày. Vậy khi lựa chọn chăn ga gối cho trẻ sơ sinh cần lưu tâm và để ý những điều gì? Bài viết dưới đây sẽ mang đến cho các bà mẹ nhiều thông tin hữu ích.
 
+![ĐỆM CAO SU XẾP KYMDAN CHO TRẺ EM](https://demxinh.vn/dem/photo/nem-xep-tre-em-600x400.jpg)
+
 ## Lựa chọn chăn ga gối đệm cho bé phải hợp phong thủy
 
 Phong thủy ở đây chính là sự cân bằng năng lượng âm dương. Lựa chọn [chăn ga gối đệm](https://demxinh.vn) cho bé hợp phong thủy chính là cách tác động và thay đổi tích cực nhất để bé có giấc ngủ ngon. Khi bé ngủ đủ giấc thì trí não và thể chất sẽ ngày càng hoàn thiện, bé lớn nhanh và những nhận thức về thế giới quan xung quanh cũng đầy đủ hơn, nhạy bén hơn.
